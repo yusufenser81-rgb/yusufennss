@@ -1,0 +1,6 @@
+{
+  "name": "Realistik Okçuluk Arenası",
+  "description": "3D dikey ekran okçuluk yarışma oyunu. Gerçekçi ok fiziği, dinamik rüzgâr ve hava koşulları, yapay zekâ rakipler ve turnuva modu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
