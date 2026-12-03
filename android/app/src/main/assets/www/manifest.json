@@ -1,0 +1,24 @@
+{
+  "name": "Wind Archer: Archery Battle",
+  "short_name": "Wind Archer",
+  "description": "3D dikey ekran okçuluk yarışma oyunu. Gerçekçi ok fiziği, dinamik rüzgâr ve hava koşulları, 1v1 bot düellosu.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#02133B",
+  "theme_color": "#02133B",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

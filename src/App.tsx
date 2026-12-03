@@ -4,6 +4,7 @@ import { MainMenu } from './components/MainMenu';
 import { MatchHud } from './components/MatchHud';
 import { MatchSummaryModal } from './components/MatchSummaryModal';
 import { ShopModal } from './components/ShopModal';
+import { SplashScreen } from './components/SplashScreen';
 import { soundEngine } from './game/audio';
 import {
   ArcheryViewport,
@@ -51,6 +52,7 @@ const ZERO_WIND: WindState = {
 
 export default function App() {
   const [progress, setProgress] = useState<PlayerProgress>(() => loadProgress());
+  const [showSplash, setShowSplash] = useState(true);
   const [muted, setMuted] = useState(false);
   const [shopOpen, setShopOpen] = useState(false);
   const [paused, setPaused] = useState(false);
@@ -908,6 +910,9 @@ export default function App() {
             onMainMenu={handleReturnToMenu}
           />
         )}
+
+        {/* Branded Launch Splash Screen */}
+        {showSplash && <SplashScreen onDone={() => setShowSplash(false)} />}
       </div>
     </div>
   );

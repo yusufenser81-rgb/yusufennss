@@ -133,14 +133,22 @@ export const MainMenu: React.FC<MainMenuProps> = ({
       {/* TOP BAR */}
       <div className="px-4 pt-4 pb-3 border-b border-white/10">
         <div className="flex items-center justify-between gap-2">
-          <div>
-            <h1 className="font-display text-2xl font-extrabold tracking-wide text-white leading-none">
-              OKÇULUK ARENASI
-            </h1>
-            <div className="text-xs text-stone-300 mt-1 flex items-center gap-2">
-              <span className="font-mono-num text-amber-300 font-semibold">Sv. {playerLevel}</span>
-              <span className="text-stone-500">·</span>
-              <span className="truncate max-w-[160px]">{equippedBow.name}</span>
+          <div className="flex items-center gap-2.5 min-w-0">
+            <img
+              src="/icons/icon-192x192.png"
+              alt="Wind Archer"
+              className="w-10 h-10 rounded-xl border border-amber-400/40 shrink-0 object-cover"
+              referrerPolicy="no-referrer"
+            />
+            <div className="min-w-0">
+              <h1 className="font-display text-xl font-extrabold tracking-wide text-white leading-none truncate">
+                WIND ARCHER
+              </h1>
+              <div className="text-[11px] text-stone-300 mt-1 flex items-center gap-1.5">
+                <span className="font-mono-num text-amber-300 font-semibold">Sv. {playerLevel}</span>
+                <span className="text-stone-500">·</span>
+                <span className="truncate max-w-[130px]">{equippedBow.name}</span>
+              </div>
             </div>
           </div>
 

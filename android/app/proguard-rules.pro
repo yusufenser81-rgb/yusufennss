@@ -1,0 +1,3 @@
+-keepattributes *Annotation*
+-keepclassmembers class com.windarcher.archerybattle.** { *; }
+-dontwarn android.webkit.**
